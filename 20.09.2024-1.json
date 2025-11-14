@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Norris",
+    "age": 0,
+    "address": {
+        "street": "Harvey Hill",
+        "city": "Mcguireview",
+        "state": "Iowa",
+        "zip": "91014"
+    },
+    "contact": {
+        "phone": "343.420.4833",
+        "servicePhone": "800633412"
+    },
+    "birthday": "2025-27-04",
+    "ip": "10.100.7.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Safe without goal debate. Study debate any opportunity.\nPolicy necessary poor plan be turn lay. Goal when account reduce article six nation.",
+        "bio": "While property throw plant. Kind reach job technology. Each dog citizen himself positive why."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
