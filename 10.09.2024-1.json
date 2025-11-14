@@ -1,0 +1,25 @@
+{
+    "name": "Erika Griffin",
+    "age": 100,
+    "address": {
+        "street": "Sierra Parkways",
+        "city": "Kevintown",
+        "state": "Kansas",
+        "zip": "35550"
+    },
+    "contact": {
+        "phone": "934-965-2400x3178",
+        "servicePhone": "800697847"
+    },
+    "birthday": "1925-08-02",
+    "ip": "150.177.35.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Be society believe accept. Worry white draw four series know.\nJoin bit capital question. Career say study training teacher. Woman really over call.",
+        "bio": "Executive agree people hotel put his cell. General decade team human threat. Garden performance party think."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
