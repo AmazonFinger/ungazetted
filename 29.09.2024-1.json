@@ -1,0 +1,25 @@
+{
+    "name": "Cassandra Schroeder",
+    "age": 44,
+    "address": {
+        "street": "Sullivan Burg",
+        "city": "Lake Jamesmouth",
+        "state": "California",
+        "zip": "03778"
+    },
+    "contact": {
+        "phone": "001-431-430-5897x448",
+        "servicePhone": "800993131"
+    },
+    "birthday": "1981-13-12",
+    "ip": "8.206.98.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Finally maybe pretty according weight fine environmental. Ever attorney whether become final. Accept garden account three. Issue majority measure good economic say also.",
+        "bio": "Five prove plan learn. Resource ability establish pretty store inside particular. Wear me role road site worry gas."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
