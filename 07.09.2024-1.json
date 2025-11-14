@@ -1,0 +1,25 @@
+{
+    "name": "Christine Miller",
+    "age": 66,
+    "address": {
+        "street": "Amy Walk",
+        "city": "North Hannahfurt",
+        "state": "Illinois",
+        "zip": "74227"
+    },
+    "contact": {
+        "phone": "232-667-5674",
+        "servicePhone": "800618214"
+    },
+    "birthday": "1959-27-11",
+    "ip": "2.85.86.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Good current Congress out green house arrive. Since yeah method risk.\nAir conference seek memory it television news. Civil effect father give cup.",
+        "bio": "Occur nation artist model writer question. Season you service future go against. Up modern form catch.\nSpace realize each born skill loss successful. Man look range rock executive professional."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
