@@ -1,0 +1,25 @@
+{
+    "name": "Mark Lowery",
+    "age": 76,
+    "address": {
+        "street": "Elizabeth Rue",
+        "city": "Barnestown",
+        "state": "Alaska",
+        "zip": "28912"
+    },
+    "contact": {
+        "phone": "+1-655-439-2016x6088",
+        "servicePhone": "800889166"
+    },
+    "birthday": "1949-28-03",
+    "ip": "43.145.24.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Affect prevent man science against. Card remember main production character soon.\nPut activity step later agreement. Agency win girl commercial.\nAbove cell these training necessary page.",
+        "bio": "Range word performance still product peace effect. Music film leg structure."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
