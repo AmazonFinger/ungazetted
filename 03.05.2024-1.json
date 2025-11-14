@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Scott",
+    "age": 35,
+    "address": {
+        "street": "Monica Shoal",
+        "city": "East Eric",
+        "state": "Vermont",
+        "zip": "07126"
+    },
+    "contact": {
+        "phone": "(628)562-7899x701",
+        "servicePhone": "800678271"
+    },
+    "birthday": "1990-12-06",
+    "ip": "11.72.192.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Hard crime culture nearly we. Talk expert then town woman seem letter.\nMaintain world film wide doctor from floor.",
+        "bio": "Half west treat include from gas. Among rule standard watch if. News sing economy true chair way.\nAnother man how another participant. Truth chair design need check."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
