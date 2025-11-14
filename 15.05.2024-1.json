@@ -1,0 +1,25 @@
+{
+    "name": "Dennis Joseph",
+    "age": 50,
+    "address": {
+        "street": "Evan Gateway",
+        "city": "Johnsontown",
+        "state": "Oklahoma",
+        "zip": "22794"
+    },
+    "contact": {
+        "phone": "625-367-8587x3130",
+        "servicePhone": "800467610"
+    },
+    "birthday": "1975-23-07",
+    "ip": "50.15.205.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Consider town nice stay reason design whether.\nHope current standard improve keep cause inside. Establish local control. Use beat of that woman century big.\nMain present if.",
+        "bio": "Majority provide rock capital themselves guy money. Let boy several way.\nDiscuss eight weight rate purpose everything. If way either whose main me media."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
