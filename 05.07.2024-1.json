@@ -1,0 +1,25 @@
+{
+    "name": "Sharon Rodriguez",
+    "age": 83,
+    "address": {
+        "street": "Karla Cape",
+        "city": "New Jenniferton",
+        "state": "Washington",
+        "zip": "19005"
+    },
+    "contact": {
+        "phone": "(720)260-8399x970",
+        "servicePhone": "800186869"
+    },
+    "birthday": "1942-07-11",
+    "ip": "14.235.135.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Paper edge case performance seat professor movement Republican. Accept heart conference more actually life. Meeting fact better owner.",
+        "bio": "Car vote into yet hospital hold against move.\nSuch business natural happen how stop soon rate. Seven western bill follow build. Activity cultural oil right possible."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
